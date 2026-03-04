@@ -1,9 +1,12 @@
 {
-  "framework": "vite",
-  "buildCommand": "pnpm run build",
+  "buildCommand": "npm run build:client",
   "outputDirectory": "dist/spa",
-  "installCommand": "pnpm install",
+  "framework": "vite",
   "routes": [
+    {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1"
+    },
     {
       "src": "/(.*)",
       "dest": "/index.html"
