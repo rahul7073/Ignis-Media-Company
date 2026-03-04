@@ -838,15 +838,15 @@ export default function Index() {
 
               <div className="flex gap-8 mt-12 pt-8 border-t border-gray-700">
                 <div>
-                  <p className="text-3xl font-bold text-red-600">500+</p>
+                  <p className="text-3xl font-bold text-red-600">300+</p>
                   <p className="text-gray-400">Projects Completed</p>
                 </div>
                 <div>
-                  <p className="text-3xl font-bold text-red-600">50+</p>
+                  <p className="text-3xl font-bold text-red-600">70+</p>
                   <p className="text-gray-400">Happy Clients</p>
                 </div>
                 <div>
-                  <p className="text-3xl font-bold text-red-600">8+</p>
+                  <p className="text-3xl font-bold text-red-600">5+</p>
                   <p className="text-gray-400">Years Experience</p>
                 </div>
               </div>
@@ -900,8 +900,16 @@ export default function Index() {
               <div className="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center mb-4">
                 <Users className="text-white" size={24} />
               </div>
-              <h3 className="text-2xl font-bold text-black mb-3">School Media Management</h3>
+              <h3 className="text-2xl font-bold text-black mb-3">School & College Media Management</h3>
               <p className="text-gray-600">Comprehensive media solutions for educational institutions to boost visibility and enrollment.</p>
+            </div>
+
+            <div className="bg-gray-50 border border-gray-200 p-8 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-1 animate-fade-in-up">
+              <div className="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center mb-4">
+                <Users className="text-white" size={24} />
+              </div>
+              <h3 className="text-2xl font-bold text-black mb-3">Graphics Design</h3>
+              <p className="text-gray-600">Comprehensive graphics solutions for educational institutions to boost visibility and enrollment.</p>
             </div>
 
             <div className="bg-gray-50 border border-gray-200 p-8 rounded-xl hover:shadow-lg transition-all duration-300 hover:-translate-y-1 animate-fade-in-up">
@@ -950,16 +958,16 @@ export default function Index() {
             <p className="text-xl text-gray-600">Comprehensive solutions for your digital and marketing needs</p>
           </div>
 
-          {/* Digital Marketing Services */}
-          <div className="mb-16">
+          {/* Political Campaign Services */}
+          <div>
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center">
-                <BarChart3 className="text-white" size={24} />
+                <Target className="text-white" size={24} />
               </div>
-              <h3 className="text-3xl font-bold text-black">📈 Digital Marketing Services</h3>
+              <h3 className="text-3xl font-bold text-black">🗳 Political Campaign Management</h3>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {digitalServices.map((service, idx) => {
+              {politicalServices.map((service, idx) => {
                 const Icon = service.icon;
                 return (
                   <div
@@ -1043,16 +1051,16 @@ export default function Index() {
             </div>
           </div>
 
-          {/* Political Campaign Services */}
-          <div>
+          {/* digital marketing Services */}
+         <div className="mb-16">
             <div className="flex items-center gap-3 mb-8">
               <div className="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center">
-                <Target className="text-white" size={24} />
+                <BarChart3 className="text-white" size={24} />
               </div>
-              <h3 className="text-3xl font-bold text-black">🗳 Political Campaign Management</h3>
+              <h3 className="text-3xl font-bold text-black">📈 Digital Marketing Services</h3>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {politicalServices.map((service, idx) => {
+              {digitalServices.map((service, idx) => {
                 const Icon = service.icon;
                 return (
                   <div
@@ -1436,7 +1444,7 @@ export default function Index() {
                   </div>
                   <div>
                     <h4 className="font-bold text-black text-lg mb-1">Email Us</h4>
-                    <p className="text-gray-600">ignisventuresmedia@gmail.com</p>
+                    <p className="text-gray-600">Info@ignisventuresmedia.com</p>
                   </div>
                 </div>
               </div>
@@ -1460,19 +1468,23 @@ export default function Index() {
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-center gap-2">
                     <ChevronRight size={18} />
-                    <span>500+ projects completed</span>
+                    <span>300+ projects completed</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <ChevronRight size={18} />
-                    <span>50+ satisfied clients</span>
+                    <span>70+ satisfied clients</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <ChevronRight size={18} />
-                    <span>8+ years of experience</span>
+                    <span>5+ years of experience</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <ChevronRight size={18} />
-                    <span>24/7 customer support</span>
+                    <span>Monday To Saturday</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <ChevronRight size={18} />
+                    <span>9:00AM To 6:00PM</span>
                   </li>
                 </ul>
               </div>

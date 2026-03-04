@@ -16,18 +16,12 @@ export const Footer = () => {
                 alt="Ignis Ventures Media"
                 className="h-10 w-auto"
               />
-              <h3 className="font-bold text-lg">Ignis Ventures</h3>
+              <h3 className="font-bold text-lg">IGNIS VENTURES MEDIA</h3>
             </div>
             <p className="text-gray-400 text-sm mb-4">Igniting Digital Growth & Political Impact</p>
             <div className="flex gap-3">
               <a href="https://www.facebook.com/share/18FKwypUL6/?mibextid=wwXIfr" className="p-2 bg-red-600/20 hover:bg-red-600 rounded-lg transition-colors">
                 <Facebook size={16} />
-              </a>
-              <a href="#" className="p-2 bg-red-600/20 hover:bg-red-600 rounded-lg transition-colors">
-                <Twitter size={16} />
-              </a>
-              <a href="#" className="p-2 bg-red-600/20 hover:bg-red-600 rounded-lg transition-colors">
-                <Linkedin size={16} />
               </a>
               <a href="https://www.instagram.com/ignis_ventures_?igsh=eW1mbXM0bWY1Zzd1&utm_source=qr" className="p-2 bg-red-600/20 hover:bg-red-600 rounded-lg transition-colors">
                 <Instagram size={16} />
@@ -69,14 +63,14 @@ export const Footer = () => {
               </div>
               <div className="flex items-center gap-2">
                 <Mail size={16} className="text-red-600" />
-                <span>ignisventuresmedia@gmail.com</span>
+                <span>Info@ignisventuresmedia.com</span>
               </div>
               <div className="flex items-start gap-2">
                 <MapPin size={16} className="text-red-600 mt-0.5" />
-                <span>India</span>
+                <span>Paota (Kotputli-Behror) - Mahendragarh (Haryana)</span>
               </div>
               <div className="flex items-center gap-2 mt-4">
-                <MessageCircle size={16} className="text-red-600" />
+                <FaWhatsapp size={16}  className="text-red-600" />
                 <a href="#" className="hover:text-red-400 transition-colors">WhatsApp</a>
               </div>
             </div>
@@ -107,9 +101,27 @@ export const Footer = () => {
           className="flex items-center justify-center w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-110 animate-bounce"
           title="Chat with us on WhatsApp"
         >
-          <MessageCircle size={24} />
+          <FaWhatsapp size={28} />
         </a>
       </div>
     </footer>
   );
 };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
